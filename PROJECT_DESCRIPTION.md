@@ -1,0 +1,3 @@
+# Project Description
+
+The Business Sales Analytics and Insights project demonstrates how data analysis supports reporting and decision-making. It uses an illustrative sales dataset with months, regions, products, quantities, prices and costs. Python and Pandas are used to inspect and summarize the data and calculate revenue and profit. Matplotlib creates charts to compare monthly, regional, category and product performance. The report presents an executive summary, findings, visualizations, insights and actionable recommendations. The dataset is synthetic and does not represent a real company.
